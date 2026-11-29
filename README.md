@@ -4,6 +4,7 @@ https://skillbox.ru/media/code/chto-takoe-kortezhi-v-python-i-kak-ikh-ispolzovat
 https://www.cyberforum.ru/python-beginners/thread2720732.html
 https://metanit.com/python/pandas/3.1.php
 https://habr.com/ru/companies/amvera/articles/826196/
+https://docs.pydantic.dev/
 
 
 
